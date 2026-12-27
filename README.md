@@ -2,11 +2,11 @@
 
 # Pulso
 
-**Convertí tu Legion Go en un panel táctil para tu PC.**
+**Convertí tu consola portátil en un panel táctil para tu PC.**
 
 Abrí juegos, silenciá el micrófono y ajustá el volumen de una sola aplicación sin salir de la partida.
 
-**[Descargar para Windows](https://github.com/BDKrqm/Pulso-Releases/releases/latest/download/Pulso.exe)** · **[Descargar para CachyOS](https://github.com/BDKrqm/Pulso-Releases/releases/latest/download/pulso-linux-x86_64)** · [Novedades](https://github.com/BDKrqm/Pulso-Releases/releases/latest)
+**[Descargar para Windows](https://github.com/BDKrqm/Pulso-Releases/releases/latest/download/Pulso.exe)** · **[Descargar para Linux](https://github.com/BDKrqm/Pulso-Releases/releases/latest/download/pulso-linux-x86_64)** · [Novedades](https://github.com/BDKrqm/Pulso-Releases/releases/latest)
 
 ![Panel de Pulso con Firefox seleccionado, controles táctiles y gráficos de CPU, RAM y GPU](imagenes/panel.png)
 
@@ -16,7 +16,14 @@ Abrí juegos, silenciá el micrófono y ajustá el volumen de una sola aplicaci�
 
 ## Una pantalla para controlar tu PC
 
-Pulso funciona directamente en Windows. Si tenés una Legion Go con CachyOS, podés usarla como control remoto por la red local. La PC ejecuta las acciones y envía al panel los estados de los botones, las ventanas y los niveles de audio. El juego sigue en la pantalla de la PC.
+¿Tenés una **Steam Deck**, una **ASUS ROG Ally**, una **Lenovo Legion Go** o una **MSI Claw**? Cuando jugás en la PC, podés darle otro uso a la pantalla de tu portátil. Elegí la descarga según el sistema que tengas instalado.
+
+| Sistema | Cómo usar Pulso |
+| --- | --- |
+| **Linux x86_64** | Usá la portátil como control remoto de tu PC con Windows por la red local. El juego sigue en el monitor y los controles quedan al alcance de la mano. |
+| **Windows 10 y 11 x64** | Controlá las aplicaciones del propio equipo, sea una PC de escritorio o una portátil. Este equipo también puede recibir comandos del cliente Linux. |
+
+La conexión remota requiere **Linux en el panel y Windows en el equipo que recibe los comandos**. Los modelos son ejemplos de uso. La compatibilidad puede variar según la distribución y el hardware.
 
 ### Live · Elegí la aplicación con un gesto
 
@@ -64,9 +71,9 @@ Tocá **Agregar** para crear un acceso. En **Editar**, mantené un botón y arra
 ## Cómo empezar
 
 1. **En la PC**, descargá [Pulso.exe](https://github.com/BDKrqm/Pulso-Releases/releases/latest/download/Pulso.exe) para Windows 10 u 11 de 64 bits. Guardalo en una carpeta de usuario y abrilo. Ya podés usar el panel localmente.
-2. **En la Legion Go**, descargá [pulso-linux-x86_64](https://github.com/BDKrqm/Pulso-Releases/releases/latest/download/pulso-linux-x86_64). En Dolphin, abrí **Propiedades → Permisos**, habilitá la ejecución y abrí el archivo.
+2. **En la portátil con Linux**, descargá [pulso-linux-x86_64](https://github.com/BDKrqm/Pulso-Releases/releases/latest/download/pulso-linux-x86_64). Desde el escritorio, marcá el archivo como ejecutable y abrilo. Si usás Dolphin, encontrás la opción en **Propiedades → Permisos**.
 3. **Conectá ambos equipos a la misma red privada**. Pulso busca la PC automáticamente. Compará los ocho caracteres de las dos pantallas y aprobá la conexión solo si coinciden.
-4. **Probá la conexión** tocando una vez el micrófono en la Legion Go. Comprobá el cambio de estado en Windows y volvé a tocarlo para restaurarlo.
+4. **Probá la conexión** tocando una vez el micrófono en la portátil. Comprobá el cambio de estado en Windows y volvé a tocarlo para restaurarlo.
 
 La aprobación queda guardada y Pulso vuelve a buscar la PC si pierde la conexión. Podés vincular una consola a la vez. Para revocar el acceso, entrá en **Conectado → Olvidar equipos vinculados**.
 
