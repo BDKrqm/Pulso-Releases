@@ -1,5 +1,7 @@
 <div align="center">
 
+**Español** · [English](README.en.md)
+
 # Pulso
 
 **Convertí tu consola portátil en un panel táctil para tu PC.**
