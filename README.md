@@ -16,7 +16,7 @@ Abrí juegos, silenciá el micrófono y ajustá el volumen de una sola aplicaci�
 
 ## Una pantalla para controlar tu PC
 
-¿Tenés una **Steam Deck**, una **ASUS ROG Ally**, una **Lenovo Legion Go** o una **MSI Claw**? Cuando jugás en la PC, podés darle otro uso a la pantalla de tu portátil. Elegí la descarga según el sistema que tengas instalado.
+¿Tenés una **Steam Deck**, una **ASUS ROG Ally** o una **MSI Claw**? Cuando jugás en la PC, podés darle otro uso a la pantalla de tu portátil. Elegí la descarga según el sistema que tengas instalado.
 
 | Sistema | Cómo usar Pulso |
 | --- | --- |
